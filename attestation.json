@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.snuke",
   "repo": "NDesumeur/neodex-plugin-snuke",
-  "version": "1.5.0",
-  "sha256": "58d9d652dcd6b7de861dd9a54d8be144f3bd08bb0abd455e5e644871b3b971c8",
-  "approvedAt": "2026-11-25T17:16:46.173Z",
+  "version": "1.5.1",
+  "sha256": "c1657105a462a505212ec70a1cf6e6e838d7c63392ab4938e7c21be9ef1c736d",
+  "approvedAt": "2026-12-03T13:21:55.738Z",
   "neobase": ">=4.0.0",
-  "signature": "tVZuhkdMa/VGEvZ6NqNTlEvvWgDmHBRxT7LMclwxCWjg6vR8ESlJtzm5ualzJshZnD9r4ISNM/OYqTkFLEgbCw=="
+  "signature": "zdxWxzVkYkW9Egt5CjFhVnAYsvf21lMetuFSyNZLPNRrSTmQVIxII22BiY3LsB6vAW8DepYvRWXG9pQDVTASBQ=="
 }
